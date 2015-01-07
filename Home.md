@@ -7,27 +7,36 @@ The <a title="Fundamental: 4. The evolution theory is a religion" href="http://m
 **The program after startup / Multilingualism (also Spanish and Dutch):**
 
 Thinknowlogy after startup:
-!(http://mafait.org/photoalbums/Startup/01.Thinknowlogy%20after%20startup.png)
+![Thinknowlogy after startup](http://mafait.org/photoalbums/Startup/01.Thinknowlogy%20after%20startup.png)
 
+Multilingualism - Spanish language (beta version):
 ![Multilingualism - Spanish language (beta version)](http://mafait.org/photoalbums/Startup/02.Multilingualism%20-%20Spanish%20language%20(beta%20version).png)
 
+Multilingualism - Dutch language:
 ![Multilingualism - Dutch language](http://mafait.org/photoalbums/Startup/03.Multilingualism%20-%20Dutch%20language.png)
 
 **Detection of semantic ambiguity:**
 
+Ambiguity - Detection of static semantic ambiguity - Boston:
 ![Ambiguity - Detection of static semantic ambiguity - Boston](http://mafait.org/photoalbums/Ambiguity/04.Ambiguity%20-%20Detection%20of%20static%20semantic%20ambiguity%20-%20Boston.png)
 
+Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (1):
 ![Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (1)](http://mafait.org/photoalbums/Ambiguity/05.Ambiguity%20-%20Detection%20of%20dynamic%20semantic%20ambiguity%20-%20President%20George%20Bush%20(1).png)
 
+Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (2):
 ![Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (2)](http://mafait.org/photoalbums/Ambiguity/05.Ambiguity%20-%20Detection%20of%20dynamic%20semantic%20ambiguity%20-%20President%20George%20Bush%20(2).png)
 
 
 **Programming in natural language:**
 
+Programming - Connect-Four - Playing rules have been read:
 ![Programming - Connect-Four - Playing rules have been read](http://mafait.org/photoalbums/Programming/07.Programming%20-%20Connect-Four%20-%20Playing%20rules%20have%20been%20read.png)
 
+Programming - Connect-Four - Playing rules are being executed:
 ![Programming - Connect-Four - Playing rules are being executed](http://mafait.org/photoalbums/Programming/08.Programming%20-%20Connect-Four%20-%20Playing%20rules%20are%20being%20executed.png)
 
+Programming - Tower of Hanoi - The rules of the puzzle have been read:
 ![Programming - Tower of Hanoi - The rules of the puzzle have been read](http://mafait.org/photoalbums/Programming/09.Programming%20-%20Tower%20of%20Hanoi%20-%20The%20rules%20of%20the%20puzzle%20have%20been%20read.png)
 
+Programming - Tower of Hanoi - The puzzle is solved:
 ![Programming - Tower of Hanoi - The puzzle is solved](http://mafait.org/photoalbums/Programming/10.Programming%20-%20Tower%20of%20Hanoi%20-%20The%20puzzle%20is%20solved.png)
