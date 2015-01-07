@@ -6,7 +6,8 @@ The <a title="Fundamental: 4. The evolution theory is a religion" href="http://m
 
 **The program after startup / Multilingualism (also Spanish and Dutch):**
 
-![Thinknowlogy after startup](http://mafait.org/photoalbums/Startup/01.Thinknowlogy%20after%20startup.png)
+Thinknowlogy after startup:
+!(http://mafait.org/photoalbums/Startup/01.Thinknowlogy%20after%20startup.png)
 
 ![Multilingualism - Spanish language (beta version)](http://mafait.org/photoalbums/Startup/02.Multilingualism%20-%20Spanish%20language%20(beta%20version).png)
 
