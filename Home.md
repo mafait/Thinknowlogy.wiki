@@ -23,12 +23,8 @@ Ambiguity - Detection of static semantic ambiguity - Boston:
 Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (1):
 ![Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (1)](http://mafait.org/photoalbums/Ambiguity/05.Ambiguity%20-%20Detection%20of%20dynamic%20semantic%20ambiguity%20-%20President%20George%20Bush%20(1).png)
 
-Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (1):
-![Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (1)](http://mafait.org/photoalbums/Ambiguity/05.Ambiguity%20-%20Detection%20of%20dynamic%20semantic%20ambiguity%20-%20President%20George%20Bush%20(1).png)
-
 Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (2):
-![Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (2)](http://mafait.org/photoalbums/Ambiguity/05.Ambiguity%20-%20Detection%20of%20dynamic%20semantic%20ambiguity%20-%20President%20George%20Bush%20(2).png)
-
+![Ambiguity - Detection of dynamic semantic ambiguity - President George Bush (2)](http://mafait.org/photoalbums/Ambiguity/06.Ambiguity%20-%20Detection%20of%20dynamic%20semantic%20ambiguity%20-%20President%20George%20Bush%20(2).png)
 
 **Programming in natural language:**
 
