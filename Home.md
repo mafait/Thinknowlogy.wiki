@@ -39,3 +39,20 @@ Programming - Tower of Hanoi - The rules of the puzzle have been read:
 
 Programming - Tower of Hanoi - The puzzle is solved:
 ![Programming - Tower of Hanoi - The puzzle is solved](http://mafait.org/photoalbums/Programming/10.Programming%20-%20Tower%20of%20Hanoi%20-%20The%20puzzle%20is%20solved.png)
+
+**Reasoning in natural language:**
+
+Reasoning - without prior knowledge:
+![Reasoning - without prior knowledge](http://mafait.org/photoalbums/Reasoning/11.Reasoning%20-%20without%20prior%20knowledge.png)
+
+Reasoning - Family - Definition of family has been read:
+![Reasoning - Family - Definition of family has been read](http://mafait.org/photoalbums/Reasoning/12.Reasoning%20-%20Family%20-%20Definition%20of%20family%20has%20been%20read.png)
+
+Reasoning - Family - Autonomous conclusions, assumptions and questions:
+![Reasoning - Family - Autonomous conclusions, assumptions and questions](http://mafait.org/photoalbums/Reasoning/13.Reasoning%20-%20Family%20-%20Autonomous%20conclusions,%20assumptions%20and%20questions.png)
+
+Reasoning - Family - Interactive reasoning:
+![Reasoning - Family - Interactive reasoning](http://mafait.org/photoalbums/Reasoning/14.Reasoning%20-%20Family%20-%20Interactive%20reasoning.png)
+
+Reasoning - Family - Justification report for the self-generated knowledge:
+![Reasoning - Family - Justification report for the self-generated knowledge](http://mafait.org/photoalbums/Reasoning/15.Reasoning%20-%20Family%20-%20Justification%20report%20for%20the%20self-generated%20knowledge.png)
